@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Teko:wght@300..700&display=swap');
+@font-face {
+  font-family: "Smash";
+  src: url("../assets/super_smash_4_1_by_pokemon_diamond-d7zxu6d.ttf") format("truetype");
+}
+
+body {
+  font-family: "Teko", sans-serif;
+  background-color: black;
+}
+
+h2{
+  font-size: 2.5rem;
+  color: blue;
+}
+
+header{
+  height: 12vh;
+  /*background-image: url("https://supersmashflash.com/wp-content/uploads/2020/02/prism.png"); */
+  background-color: black;
+  border-bottom: 3px solid #b30000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px 40px 0px 40px;
+}
+
+.nav{
+  width: 150px;
+  height: 12vh;
+  background: linear-gradient(180deg,#c9111d 0%,#a80811 60%,#b30000 100%);
+  transform: skew(-20deg);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  border: 0px;
+  text-decoration: none;
+}
+
+.nav_black{
+  width: 150px;
+  height: 12vh;
+  background-color: black;
+  transform: skew(-20deg);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  text-decoration: none;
+}
+
+.navorg{
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+
+h1{
+  color: white;
+  font-weight: 550;
+  font-size: 1.5rem;
+}
+
+.hero{
+  height: 85vh;
+  /*background-image: url("https://wallpapercat.com/w/full/6/b/4/13206-2880x1800-desktop-hd-doctor-who-background.jpg");*/
+  background: url("https://images.ctfassets.net/nnkxuzam4k38/72FI1uoNvyy66AU9lmkxD0/29545557828129fd31864cdd486457f4/white-radial-gradient.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero img{
+  height: 350px;
+  width: 650px;
+}
+
+.botao{
+  width: 150px;
+  height: 8vh;
+  background: linear-gradient(180deg,#c9111d 0%,#a80811 60%,#b30000 100%);
+  transform: skew(-20deg);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  text-decoration: none;
+}
+
