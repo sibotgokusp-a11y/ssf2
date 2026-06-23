@@ -23,13 +23,23 @@ export function Inicio(){
         </div>
       </header>
       <section className={estilos.hero}>
-        <img src="https://static.wikia.nocookie.net/mcleodgaming/images/3/3f/SSF2_third_logo.png/revision/latest?cb=20150213094041"></img>
-        <h2>Ver mais!</h2>
+        <video 
+            src="https://cdn2.steamgriddb.com/logo_thumb/1415fe9fea0fa1e45dddcff5682239a0.webm"
+            autoPlay 
+            loop 
+            muted 
+            playsInline 
+            width="40%"
+          />
+        <a className={estilos.botaoHero} href='#'>Ver mais!</a>
       </section>
       <section className={estilos.content}>
         <div className={estilos.sobre}>
+          <div className={estilos.part1}>
+            <img className={estilos.imgsobre} src="https://pbs.twimg.com/media/GyicvjCWEAA0G30.jpg"></img>
+          </div>
           
-          <img className={estilos.imgsobre} src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0u_1fJyty7iuzEpambE971gc2PhTztn_B0yVo_8V0uFZJcUtfNm7lyfU-&s=10"></img>
+          
           <div className={estilos.textsobre}>
             <p className={estilos.text}>O que é o</p>
             <h1>Smash Flash 2</h1>
@@ -38,6 +48,19 @@ export function Inicio(){
 Disponível para jogar direto do seu navegador ou via download, o SSF2 oferece uma experiência competitiva fluida, controles personalizáveis e atualizações constantes há mais de uma década.</p>
           </div>
           
+        </div>
+
+        <div className={estilos.sobre}>
+          <div className={estilos.textsobre}>
+            <p className={estilos.text}>O que é o</p>
+            <h1>Smash Flash 2</h1>
+            <p>O Super Smash Flash 2 (SSF2) é o maior e mais popular fan-game baseado na franquia Super Smash Bros da Nintendo. Desenvolvido pela McLeodGaming, ele une a jogabilidade clássica de luta em plataforma com um elenco dos sonhos que você nunca verá em nenhum console oficial.
+
+Disponível para jogar direto do seu navegador ou via download, o SSF2 oferece uma experiência competitiva fluida, controles personalizáveis e atualizações constantes há mais de uma década.</p>
+          </div>
+          <div className={estilos.part1}>
+            <img className={estilos.imgsobre} src="https://pbs.twimg.com/media/GyicvjCWEAA0G30.jpg"></img>
+          </div>          
         </div>
 
         <div className={estilos.repre}>
@@ -61,6 +84,13 @@ Disponível para jogar direto do seu navegador ou via download, o SSF2 oferece u
           </div>
         </div>
         
+        <div className={estilos.repre}>
+          
+        </div>
+        
+        <footer>
+          
+        </footer>
       </section>
     </div>
   )
